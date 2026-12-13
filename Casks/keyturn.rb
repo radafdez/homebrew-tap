@@ -1,6 +1,6 @@
 cask "keyturn" do
-  version "1.5.1"
-  sha256 "8f16ee585ce360356a0bdd275a054f4bd34c93aec0026219d3047b1fa480ea3d"
+  version "1.6.0"
+  sha256 "4dcb4a7470186a18e77c6d69a2f85ee3ca47d4885ca646a7b3cd019fdb9a3437"
 
   url "https://github.com/radafdez/keyturn/releases/download/v#{version}/Keyturn-#{version}.zip"
   name "Keyturn"
